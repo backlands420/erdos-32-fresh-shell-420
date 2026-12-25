@@ -1,0 +1,101 @@
+F(N)=12 for all 321<=N<=420
+321 12 CP-SAT, CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+322 12 CP-SAT, CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+323 12 CP-SAT, CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+324 12 CP-SAT, CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+325 12 CP-SAT, CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+326 12 CP-SAT, CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+327 12 CP-SAT, CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+328 12 CP-SAT, CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+329 12 CP-SAT, CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+330 12 CP-SAT, CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+331 12 CP-SAT, CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+332 12 CP-SAT, CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+333 12 CP-SAT, CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+334 12 CP-SAT, CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+335 12 CP-SAT, CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+336 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+337 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+338 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+339 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+340 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+341 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+342 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+343 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+344 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+345 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+346 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+347 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+348 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+349 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+350 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+351 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+352 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+353 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+354 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+355 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+356 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+357 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+358 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+359 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+360 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+361 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+362 12 CaDiCaL+totalizer, kissat+DRAT, referee branch-and-bound
+363 12 CaDiCaL+totalizer, referee branch-and-bound
+364 12 CaDiCaL+totalizer, referee branch-and-bound
+365 12 CaDiCaL+totalizer, referee branch-and-bound
+366 12 CaDiCaL+totalizer, referee branch-and-bound
+367 12 CaDiCaL+totalizer, referee branch-and-bound
+368 12 CaDiCaL+totalizer, referee branch-and-bound
+369 12 CaDiCaL+totalizer, referee branch-and-bound
+370 12 CaDiCaL+totalizer, referee branch-and-bound
+371 12 CaDiCaL+totalizer, referee branch-and-bound
+372 12 CaDiCaL+totalizer, referee branch-and-bound
+373 12 CaDiCaL+totalizer, referee branch-and-bound
+374 12 CaDiCaL+totalizer, referee branch-and-bound
+375 12 CaDiCaL+totalizer, referee branch-and-bound
+376 12 CaDiCaL+totalizer, referee branch-and-bound
+377 12 CaDiCaL+totalizer, referee branch-and-bound
+378 12 CaDiCaL+totalizer, referee branch-and-bound
+379 12 CaDiCaL+totalizer, referee branch-and-bound
+380 12 CaDiCaL+totalizer, referee branch-and-bound
+381 12 CaDiCaL+totalizer, referee branch-and-bound
+382 12 CaDiCaL+totalizer, referee branch-and-bound
+383 12 CaDiCaL+totalizer, referee branch-and-bound
+384 12 CaDiCaL+totalizer, referee branch-and-bound
+385 12 CaDiCaL+totalizer, referee branch-and-bound
+386 12 CaDiCaL+totalizer, referee branch-and-bound
+387 12 CaDiCaL+totalizer, referee branch-and-bound
+388 12 CaDiCaL+totalizer, referee branch-and-bound
+389 12 CaDiCaL+totalizer, referee branch-and-bound
+390 12 CaDiCaL+totalizer, referee branch-and-bound
+391 12 CaDiCaL+totalizer, referee branch-and-bound
+392 12 CaDiCaL+totalizer, referee branch-and-bound
+393 12 CaDiCaL+totalizer, referee branch-and-bound
+394 12 CaDiCaL+totalizer, referee branch-and-bound
+395 12 CaDiCaL+totalizer, referee branch-and-bound
+396 12 CaDiCaL+totalizer, referee branch-and-bound
+397 12 CaDiCaL+totalizer, referee branch-and-bound
+398 12 CaDiCaL+totalizer, referee branch-and-bound
+399 12 CaDiCaL+totalizer, referee branch-and-bound
+400 12 CaDiCaL+totalizer, referee branch-and-bound
+401 12 CaDiCaL+totalizer, referee branch-and-bound
+402 12 CaDiCaL+totalizer, referee branch-and-bound
+403 12 CaDiCaL+totalizer, referee branch-and-bound
+404 12 CaDiCaL+totalizer, referee branch-and-bound
+405 12 CaDiCaL+totalizer, referee branch-and-bound
+406 12 CaDiCaL+totalizer, referee branch-and-bound
+407 12 CaDiCaL+totalizer, referee branch-and-bound
+408 12 CaDiCaL+totalizer, referee branch-and-bound
+409 12 CaDiCaL+totalizer, referee branch-and-bound
+410 12 CaDiCaL+totalizer, referee branch-and-bound
+411 12 CaDiCaL+totalizer, referee branch-and-bound
+412 12 CaDiCaL+totalizer, referee branch-and-bound
+413 12 CaDiCaL+totalizer, referee branch-and-bound
+414 12 CaDiCaL+totalizer, referee branch-and-bound
+415 12 CaDiCaL+totalizer, referee branch-and-bound
+416 12 CaDiCaL+totalizer, referee branch-and-bound
+417 12 CaDiCaL+totalizer, referee branch-and-bound
+418 12 CaDiCaL+totalizer, referee branch-and-bound
+419 12 CaDiCaL+totalizer, referee branch-and-bound
+420 12 CaDiCaL+totalizer, referee branch-and-bound
